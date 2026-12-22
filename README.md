@@ -1,6 +1,4 @@
-<img src="assets/logo.png" alt="OCAAD logo" width="144">
-
-# OCAAD (IJCAI 2026)
+# <img src="assets/logo.png" alt="OCAAD logo" width="64" align="absmiddle"> OCAAD (IJCAI 2026)
 
 OCAAD stands for Object-Centric Alignment and Anchor Distillation for Weakly Supervised Referring Expression Comprehension.
 
